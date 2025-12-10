@@ -1,0 +1,131 @@
+body{
+    background-color: black;
+}
+header{
+    display: flex;
+}
+/* nav bar css  and asid*/
+#img1{
+    width: 200px;
+    height: 130px;
+}
+#a1{
+    float:left;
+    padding-left: 100px;
+}
+ul{
+   list-style: none; 
+}
+
+a{
+    display: block; 
+    text-decoration-line: none;
+    margin: 2px;
+    padding: 10px;
+    text-align: right;
+    color: aqua;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 15px;
+}
+a:hover{
+    background-color: aqua;
+    color: black;
+    transition: all 0.3s ease
+}
+aside{
+width: fit-content;
+background-color: rgb(41, 42, 45);
+  border-radius: 15px;
+}
+h1{
+    color:aqua;
+    text-align: center;
+}
+h2{
+     color:rgb(217, 224, 224);
+    text-align: center;
+}
+
+hr{
+    color: aqua;
+    opacity: 20%;
+}
+
+/*articles css and footer*/
+/*section of introduction*/
+#Introduction{
+    display: flex;
+    align-items: center;
+    margin: 30px;
+    transition: all 0.5s ease
+}
+#Introduction:hover {
+            transform: translateY(-10px); 
+            box-shadow: 0 20px 30px rgba(0,0,0,0.2); 
+            
+        }
+#Intrdcution:hover #img {
+            transform: scale(1.1); 
+        }
+/*section of video*/
+#v,video{
+    display: flex;
+    padding-left: 100px;
+    margin: 30px;
+    transition: all 0.5s ease
+}
+#v:hover {
+            transform: translateY(-10px); 
+            box-shadow: 0 20px 30px rgba(0,0,0,0.2);            
+        }
+#v:hover video {
+         transform: scale(1.1);
+            
+        }
+
+/*section of history*/
+#h{
+    display: flex;
+    align-items: center;
+    margin: 30px;
+    transition: all 0.5s ease
+}
+#h:hover{
+transform: translateY(-10px); 
+ box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+}
+/*section of types*/
+#Types{
+    display: flex;
+    align-items: center;
+    margin: 30px;
+    transition: all 0.5s ease 
+}
+#Types:hover{
+    transform: translateY(-10px); 
+ box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+}
+
+
+/* img in all web */      
+#img{
+width: 500px;
+height: 300px;
+border-radius: 15px;
+}
+/*footer css*/
+footer{
+    height: 80px;
+background-color: rgb(41, 42, 45);
+  border-radius: 15px;
+  margin: 30px;
+}
+h3{
+    color: white;
+    text-align: center;
+    font-size: x-large;
+    padding: 20px;
+}
+
+
+     

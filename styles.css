@@ -1,0 +1,37 @@
+body {
+font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: #000014;
+  line-height: 1.8;
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+h1, h2 {
+  color: aqua;
+}
+
+p {
+
+  font-size: 18px;
+  opacity: 0.9;
+  color: #e6e6ff;
+  line-height: 1.8;
+}
+
+img {
+max-width: 500px;
+border-radius: 10px;
+margin-top: 15px;
+}
+section {
+margin-bottom: 80px; 
+padding-bottom: 20px;
+transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+section:hover {
+transform: scale(1.02);
+
+}
